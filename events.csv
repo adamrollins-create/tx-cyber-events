@@ -1,4 +1,8 @@
 org,group/chapter,city,event_title,start_date,start_time,end_date,end_time,address/venue,registration_url,source_url
-(ISC)²,Alamo (San Antonio),San Antonio,February 2026 ISC2 Alamo Chapter Meeting,2026-02-05,05:00,2026-02-05,,,https://alamoisc2.org/event-6535474,https://alamoisc2.org/events
-ISSA,Alamo (San Antonio),San Antonio,February 2026 Quarterly Meeting - Women In Tech,2026-02-17,17:00,2026-02-17,,,https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech,https://www.alamoissa.org/event-list
-ISSA,Alamo (San Antonio),San Antonio,Upcoming Events,2026-02-17,17:00,2026-02-17,,,https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech,https://www.alamoissa.org/event-list
+Conference,ISMG Dallas Summit,Dallas,DynamicCISO Leadership Excellence 2026,2026-12-01,01:00,2026-12-01,,,https://ismg.events/summit/dynamicciso-excellence-awards-2026/,https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/
+Conference,ISMG Dallas Summit,Dallas,AI for Cybersecurity in 2027,2026-12-02,02:00,2026-12-02,,,https://ismg.events/custom-events/ai-for-cybersecurity-in-2027/,https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/
+Conference,ISMG Dallas Summit,Dallas,Cybersecurity Implications of AI Virtual Summit,2026-12-03,03:00,2026-12-03,,,https://ismg.events/summit/implications-of-ai-virtual-dec-2026/,https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/
+(ISC)²,Alamo (San Antonio),San Antonio,December 2026 ISC2 Alamo Chapter Meeting - Hybrid,2026-12-03,03:00,2026-12-03,,,https://alamoisc2.org/event-6918710,https://alamoisc2.org/events
+Meetup,dc512 ATX,Austin,DC512 December Meetup,2026-12-07,07:00,2026-12-07,,,https://www.meetup.com/dc512atx/events/317598910/?eventOrigin=group_upcoming_events,https://www.meetup.com/dc512atx/
+ISSA,Alamo (San Antonio),San Antonio,3rd Annual Jingle Mingle,2026-12-17,17:00,2026-12-17,,,https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle,https://www.alamoissa.org/event-list
+ISSA,Alamo (San Antonio),San Antonio,Upcoming Events,2026-12-17,17:00,2026-12-17,,,https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle,https://www.alamoissa.org/event-list
