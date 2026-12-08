@@ -3,27 +3,51 @@ VERSION:2.0
 CALSCALE:GREGORIAN
 PRODID:-//Texas Cyber Events Monitor//EN
 BEGIN:VEVENT
-UID:9e0ff7a574a3e8e9@txcyberevents
-DTSTAMP:20260130T161606Z
-SUMMARY:February 2026 ISC2 Alamo Chapter Meeting
-DTSTART:20260205T050000
-DESCRIPTION:(ISC)² — Alamo (San Antonio) | City: San Antonio | Source: https://alamoisc2.org/events | Registration: https://alamoisc2.org/event-6535474
-URL:https://alamoisc2.org/event-6535474
+UID:832cfc804187e80c@txcyberevents
+DTSTAMP:20261208T024135Z
+SUMMARY:The AI-Ready GCC From Business Ambition to Technology Readiness – Bengaluru
+DTSTART:20261209T090000
+DESCRIPTION:Conference — ISMG Dallas Summit | City: Dallas | Source: https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/ | Registration: https://ismg.events/custom-events/gcc-business-ambition-bengaluru/
+URL:https://ismg.events/custom-events/gcc-business-ambition-bengaluru/
 END:VEVENT
 BEGIN:VEVENT
-UID:d284c75c68e6d4f8@txcyberevents
-DTSTAMP:20260130T161606Z
-SUMMARY:February 2026 Quarterly Meeting - Women In Tech
-DTSTART:20260217T170000
-DESCRIPTION:ISSA — Alamo (San Antonio) | City: San Antonio | Source: https://www.alamoissa.org/event-list | Registration: https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech
-URL:https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech
+UID:6509dc53cb356e3d@txcyberevents
+DTSTAMP:20261208T024135Z
+SUMMARY:The AI-Ready GCC From Business Ambition to Technology Readiness – Hyderabad
+DTSTART:20261210T100000
+DESCRIPTION:Conference — ISMG Dallas Summit | City: Dallas | Source: https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/ | Registration: https://ismg.events/custom-events/gcc-business-ambition-hyderabad/
+URL:https://ismg.events/custom-events/gcc-business-ambition-hyderabad/
 END:VEVENT
 BEGIN:VEVENT
-UID:23470b62e43658b2@txcyberevents
-DTSTAMP:20260130T161606Z
+UID:dabc2aed249b30f0@txcyberevents
+DTSTAMP:20261208T024135Z
+SUMMARY:Cyber Resilience in the AI Era: Board Confidence vs. Operational Reality
+DTSTART:20261211T110000
+DESCRIPTION:Conference — ISMG Dallas Summit | City: Dallas | Source: https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/ | Registration: https://ismg.events/custom-events/cyber-resilience-in-the-ai-era/
+URL:https://ismg.events/custom-events/cyber-resilience-in-the-ai-era/
+END:VEVENT
+BEGIN:VEVENT
+UID:4b0f2ca518526299@txcyberevents
+DTSTAMP:20261208T024135Z
+SUMMARY:The AI-Ready GCC From Business Ambition to Technology Readiness – Chennai
+DTSTART:20261215T150000
+DESCRIPTION:Conference — ISMG Dallas Summit | City: Dallas | Source: https://ismg.events/summit/cybersecurity-summit-datasecurity-2025/ | Registration: https://ismg.events/custom-events/gcc-business-ambition-chennai/
+URL:https://ismg.events/custom-events/gcc-business-ambition-chennai/
+END:VEVENT
+BEGIN:VEVENT
+UID:790b19b16f2dd6ca@txcyberevents
+DTSTAMP:20261208T024135Z
+SUMMARY:3rd Annual Jingle Mingle
+DTSTART:20261217T170000
+DESCRIPTION:ISSA — Alamo (San Antonio) | City: San Antonio | Source: https://www.alamoissa.org/event-list | Registration: https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle
+URL:https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle
+END:VEVENT
+BEGIN:VEVENT
+UID:157a7f10ea19d3e0@txcyberevents
+DTSTAMP:20261208T024135Z
 SUMMARY:Upcoming Events
-DTSTART:20260217T170000
-DESCRIPTION:ISSA — Alamo (San Antonio) | City: San Antonio | Source: https://www.alamoissa.org/event-list | Registration: https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech
-URL:https://www.alamoissa.org/event-details/february-2026-quarterly-meeting-women-in-tech
+DTSTART:20261217T170000
+DESCRIPTION:ISSA — Alamo (San Antonio) | City: San Antonio | Source: https://www.alamoissa.org/event-list | Registration: https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle
+URL:https://www.alamoissa.org/event-details/3rd-annual-jingle-mingle
 END:VEVENT
 END:VCALENDAR
